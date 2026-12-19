@@ -58,6 +58,12 @@ O manual completo, com a lista de mensagens de erro, fica no próprio complement
 
 A imagem vai direto do seu computador para a API da Google, sem intermediários. No nível gratuito da API, a Google pode usar o conteúdo enviado para melhorar os seus produtos, por isso evite descrever telas com dados sigilosos. A chave fica gravada em texto simples no arquivo de configuração do NVDA, no seu computador, e só é enviada à Google. O complemento fica desativado nas telas seguras do Windows.
 
+## Licença
+
+Copyright © 2026 Lucas Antonio Ferreira de Oliveira.
+
+Este complemento é software livre, distribuído sob a Licença Pública Geral GNU, versão 3 (GPL v3). Você pode usá-lo, estudá-lo, modificá-lo e redistribuí-lo nos termos dessa licença. O texto completo está no arquivo `LICENSE`.
+
 ## Estrutura do repositório
 
 - `addon`: o conteúdo do complemento, com o manifesto, o código em `globalPlugins/geminiDescriber` e o manual em `doc`.
